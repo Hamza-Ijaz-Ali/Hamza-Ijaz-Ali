@@ -54,7 +54,7 @@
 | --- | --- | --- |
 | [**Elevaiyt**](https://staging.elevaiyt.io/) | **Frontend Lead**: led the admin panel and client portal, met the client daily, and built the core analysis sections (Insights, Risk Foresight, maturity and trend analysis) | React, TypeScript, Redux Toolkit, Recharts, shadcn/ui |
 | [**Tealpot**](https://www.tealpot.com) | Built an AI voice-call system in the admin panel with ElevenLabs | Next.js, ElevenLabs, Stripe, Socket.IO |
-| [**Sportconn**](https://www.sportconn.com) | Built the marketplace module and blog system in the Angular admin panel | Angular, Next.js, Firebase, Stripe |
+| [**Sportconn**](https://www.sportconn.com) | Built the marketplace module and blog system in the Angular admin panel, plus blog rendering on the Next.js web app | Angular, Next.js, Firebase, Stripe |
 | [**Nexa AI**](https://trynexa.com) | Worked on the React Native mobile app and web features | React Native (Expo), React, OpenAI |
 | [**Next Sprint**](https://nextsprint.nextpak.org/) | Built an MCP server so AI assistants can manage tasks and boards | Next.js, TypeScript, MCP SDK, Prisma |
 | [**Lamborghini Owner Group**](https://lamborghini-group.ch/en) | Worked on the multilingual member platform and admin panel | Next.js, React, Firebase, next-intl |
